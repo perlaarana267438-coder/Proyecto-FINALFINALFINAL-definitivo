@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!--barra de nav-->
+    <header class="menu-arriba">
+        <div class="contenedor-menu">
+            <a href="#inicio" class="logo">Marina.dev ♡</a>
+            <nav>
+                <ul class="enlaces-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--inicio-->
+    <section id="inicio" class="seccion-inicio">
+        <div class="contenido-inicio">
+            <span class="etiqueta-saludo">Bienvenido a mi espacio ♡</span>
+            <h1>Soy <span id="texto-animado"></span></h1>
+            <p>Estudiante de ingeniería. Me encanta crear páginas rositas</p>
+            <div class="botones-inicio">
+                <a href="#proyectos" class="boton-rosa">Ver mis proyectos</a>
+                <button type="button" id="btn-magia" class="boton-borde">confeti</button>
+            </div>
+        </div>
+    </section>
+
+    <!--sobre-mi-->
+    <section id="sobre-mi" class="seccion">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Sobre mí</h2>
+            <div class="caja-sobre-mi">
+                <p>
+                    Soy una estudiante de ingeniería en software. Me gusta combinar una estética rosita con código bien documentado.
+                </p>
+                <div class="lista-habilidades">
+                    <span class="habilidad">HTML</span>
+                    <span class="habilidad">CSS</span>
+                    <span class="habilidad">JavaScript</span>
+                    <span class="habilidad">APIs REST</span>
+                    <span class="habilidad">GitHub</span>
+                    <span class="habilidad">Diseño Responsivo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--aqui salen los proyects del api-->
+    <section id="proyectos" class="seccion fondo-suave">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Mis Proyectos</h2>
+            <p class="descripcion-seccion">Estos proyectos se cargan automáticamente desde mi portafolio en la nube</p>
+
+            <div id="contenedor-proyectos" class="cuadricula-proyectos">
+                <p class="mensaje-carga">Cargando proyectos... ♡</p>
+            </div>
+        </div>
+    </section>
+
+    <!--contacto-->
+    <section id="contacto" class="seccion">
+        <div class="contenedor caja-contacto">
+            <h2 class="titulo-seccion">¿Trabajamos juntos?</h2>
+            <p>Si te gustó mi trabajo o quieres platicar sobre algún proyecto web, puedes encontrarme en GitHub.</p>
+            <a href="https://github.com/perlaarana267438-coder" target="_blank" class="boton-rosa">Visitar mi GitHub →</a>
+        </div>
+    </section>
+
+    <footer class="pie-pagina">
+        <p>Hecho con ♡ por Marina Arana • 2026</p>
+    </footer>
+
+    <!--librerias-->
+    <script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    
+    <!--el js-->
+    <script src="js/app.js"></script>
+</body>
+</html>
